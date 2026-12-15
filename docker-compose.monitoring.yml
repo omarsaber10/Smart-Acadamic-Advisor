@@ -1,0 +1,28 @@
+# Gmail seat alerts: adds the background worker to the normal stack.
+#   $compose = @('-f','docker-compose.yml','-f','docker-compose.monitoring.yml')
+#   docker compose @compose up -d --build
+# Needs .env (application settings) and .env.monitoring (Gmail settings) in the project root.
+services:
+  db:
+    volumes:
+      # fresh databases get the alert table automatically; existing ones use: seat_monitor --init
+      - ./migration_v12_seat_watch.sql:/docker-entrypoint-initdb.d/06_migration_v12_seat_watch.sql:ro
+
+  monitor:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    env_file:
+      - .env
+      - .env.monitoring
+    environment:
+      DATABASE_URL: postgresql://postgres:advisor_password@db:5432/advisor
+      PYTHONUNBUFFERED: "1"
+    depends_on:
+      db:
+        condition: service_healthy
+    command: ["python", "-m", "advisor.services.seat_monitor"]
+    healthcheck:
+      disable: true
+    restart: unless-stopped
+

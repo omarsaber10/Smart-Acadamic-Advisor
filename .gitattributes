@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.png binary
+*.jpg binary
+# Keep the language bar about the code, not the seed data
+seed_*.sql linguist-generated=true
+data/** linguist-documentation=true
+
