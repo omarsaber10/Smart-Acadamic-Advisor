@@ -260,12 +260,12 @@ smart-academic-advisor/
 
 **Students**
 
-| Name |
-|---|
-| Omar Saber Ali | https://www.linkedin.com/in/omarsaberali/
-| Youssef Gamal |
-| Abdallah Abdelrahim |
-| Omar Ahmed Elsayed |
+| Name | Profiles |
+|---|---|
+| Omar Saber Ali | [LinkedIn](https://www.linkedin.com/in/omarsaberali/) |
+| Youssef Gamal | [LinkedIn](https://www.linkedin.com/in/yousef-gamal-0374a8313) |
+| Abdallah Abdelrahim | [GitHub](https://github.com/Abdullah-Moon) · [LinkedIn](https://www.linkedin.com/in/abdullah-abdulrahem-abdulaty/) |
+| Omar Ahmed Elsayed | [LinkedIn](https://www.linkedin.com/in/omar-ahmed-shoman) |
 
 **Instructors:** Mostafa Atlam · Baraa Abu Sallout
 
