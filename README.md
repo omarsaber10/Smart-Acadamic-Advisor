@@ -262,7 +262,7 @@ smart-academic-advisor/
 
 | Name |
 |---|
-| Omar Saber Ali |
+| Omar Saber Ali | https://www.linkedin.com/in/omarsaberali/
 | Youssef Gamal |
 | Abdallah Abdelrahim |
 | Omar Ahmed Elsayed |
